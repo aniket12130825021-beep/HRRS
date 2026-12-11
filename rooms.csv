@@ -1,0 +1,9 @@
+room_id,room_type,price_per_night,max_guests
+1,Standard,2500,2
+2,Standard,2500,2
+3,Standard,2800,2
+4,Deluxe,4500,3
+5,Deluxe,4500,3
+6,Deluxe,5000,3
+7,Suite,8000,4
+8,Suite,8500,4
